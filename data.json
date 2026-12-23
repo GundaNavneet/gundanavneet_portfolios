@@ -102,11 +102,11 @@
       },
       {
         "name": "Cloud Cost Analysis & Optimization (Azure pricing, multi-cloud comparison)",
-        "level": 75
+        "level": 90
       },
       {
         "name": "Cloud pricing automation (Azure Retail Prices API, IBM Cloud Global Catalog)",
-        "level": 70
+        "level": 85
       }
     ],
     "CI/CD & DevOps": [
