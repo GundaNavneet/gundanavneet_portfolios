@@ -1,8 +1,8 @@
 {
   "meta": {
     "github_owner": "GundaNavneet",
-    "github_repo": "gundanavneet_portfilos",
-    "last_updated": "2026-03-26"
+    "github_repo": "gundanavneet_portfolios",
+    "last_updated": "2026-12-23"
   },
   "basic": {
     "name": "Navneet Gunda",
@@ -41,7 +41,12 @@
         "Integrated automated QA testing into CI/CD pipelines",
         "Leveraged AI tools to build and deploy AI agents for process automation",
         "Improved deployment efficiency and reduced manual intervention",
-        "Ensured system stability through monitoring and rapid issue resolution"
+        "Ensured system stability through monitoring and rapid issue resolution",
+        "Operate and monitor AKS clusters across dev, QA, E2E, shared and performance environments for the Made2Manage platform",
+        "Triage Azure DevOps infra and database-upgrade pipeline failures by tracing them to pipeline YAML and PowerShell scripts",
+        "Enforce SonarQube quality gates, with SonarLint feedback in the IDE",
+        "Build CPU and performance reports from Azure Log Analytics (KQL, Container Insights) for stakeholders",
+        "Built Claude Code skills that automate the daily DevOps health check and infra/script change reviews"
       ]
     },
     {
@@ -65,27 +70,35 @@
     "Cloud & Infrastructure": [
       {
         "name": "Microsoft Azure",
-        "level": 100
+        "level": 90
       },
       {
         "name": "Docker",
-        "level": 100
+        "level": 88
       },
       {
         "name": "Kubernetes (AKS)",
-        "level": 100
+        "level": 90
       },
       {
         "name": "Terraform",
-        "level": 100
+        "level": 85
       },
       {
         "name": "Ansible",
-        "level": 100
+        "level": 75
       },
       {
-        "name": "GITHUB",
-        "level": 100
+        "name": "GitHub",
+        "level": 85
+      },
+      {
+        "name": "Azure IaaS (VMs, networking, storage)",
+        "level": 85
+      },
+      {
+        "name": "AWS (working knowledge)",
+        "level": 35
       }
     ],
     "CI/CD & DevOps": [
@@ -144,15 +157,23 @@
       {
         "name": "SonarQube",
         "level": 78
+      },
+      {
+        "name": "KQL / Azure Log Analytics (Container Insights)",
+        "level": 85
+      },
+      {
+        "name": "Splunk",
+        "level": 75
       }
     ],
     "AI Technologies & Tools": [
       {
-        "name": "LLMs & Assistants: OpenAI (ChatGPT), Google Gemini, Anthropic Claude",
+        "name": "LLMs & Assistants: OpenAI (ChatGPT), Google Gemini, Anthropic Claude (incl. Claude Code)",
         "level": 90
       },
       {
-        "name": "New SkillCode Generation & Review: GitHub Copilot, ChatGPT for scripting, debugging, and automation",
+        "name": "Code Generation & Review: GitHub Copilot, ChatGPT for scripting, debugging, and automation",
         "level": 90
       },
       {
