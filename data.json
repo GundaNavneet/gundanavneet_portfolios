@@ -99,6 +99,14 @@
       {
         "name": "AWS (working knowledge)",
         "level": 35
+      },
+      {
+        "name": "Cloud Cost Analysis & Optimization (Azure pricing, multi-cloud comparison)",
+        "level": 75
+      },
+      {
+        "name": "Cloud pricing automation (Azure Retail Prices API, IBM Cloud Global Catalog)",
+        "level": 70
       }
     ],
     "CI/CD & DevOps": [
